@@ -1,6 +1,6 @@
-# FB 廣告工具箱 v3.0
+# Facebook Ad Preview Link & Screenshot Tool
 
-自動抓取 Facebook 廣告的 `fb.me` 預覽連結，並將截圖直接寫入 Google Sheet。
+Automatically fetch Facebook ad `fb.me` preview links and write screenshots directly into Google Sheet.
 
 ---
 

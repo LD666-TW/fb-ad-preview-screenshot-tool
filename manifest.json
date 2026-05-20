@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "FB 廣告工具箱",
+  "name": "FB Ad Preview Screenshot Tool",
   "version": "3.0.0",
-  "description": "自動抓取 fb.me 連結 + 截圖並產出 Excel（合併版）",
+  "description": "Automatically fetch Facebook ad fb.me preview links and write screenshots directly into Google Sheet.",
   "permissions": [
     "activeTab",
     "scripting",
@@ -20,7 +20,7 @@
   },
   "action": {
     "default_popup": "popup.html",
-    "default_title": "FB 廣告工具箱"
+    "default_title": "FB Ad Preview Screenshot Tool"
   },
   "content_scripts": [
     {
