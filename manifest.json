@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "FB 廣告工具箱",
+  "version": "3.0.0",
+  "description": "自動抓取 fb.me 連結 + 截圖並產出 Excel（合併版）",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads",
+    "tabs",
+    "storage",
+    "windows",
+    "notifications"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "FB 廣告工具箱"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.facebook.com/*",
+        "https://business.facebook.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
